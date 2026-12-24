@@ -61,6 +61,7 @@
 | [0050-powx-n](https://github.com/adhilek19/leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/adhilek19/leetcode/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/adhilek19/leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0231-power-of-two](https://github.com/adhilek19/leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/adhilek19/leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/adhilek19/leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/adhilek19/leetcode/tree/master/0268-missing-number) |
@@ -141,6 +142,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/adhilek19/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/adhilek19/leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/adhilek19/leetcode/tree/master/0342-power-of-four) |
 ## Sorting
@@ -216,6 +218,7 @@
 | [0002-add-two-numbers](https://github.com/adhilek19/leetcode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/adhilek19/leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/adhilek19/leetcode/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/adhilek19/leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/adhilek19/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/adhilek19/leetcode/tree/master/0342-power-of-four) |
 ## Linked List
