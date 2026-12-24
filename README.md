@@ -176,6 +176,7 @@
 | [0088-merge-sorted-array](https://github.com/adhilek19/leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/adhilek19/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/adhilek19/leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0234-palindrome-linked-list](https://github.com/adhilek19/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0349-intersection-of-two-arrays](https://github.com/adhilek19/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/adhilek19/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/adhilek19/leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -219,6 +220,7 @@
 | [0050-powx-n](https://github.com/adhilek19/leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/adhilek19/leetcode/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/adhilek19/leetcode/tree/master/0231-power-of-two) |
+| [0234-palindrome-linked-list](https://github.com/adhilek19/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/adhilek19/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/adhilek19/leetcode/tree/master/0342-power-of-four) |
 ## Linked List
@@ -226,6 +228,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/adhilek19/leetcode/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/adhilek19/leetcode/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/adhilek19/leetcode/tree/master/0234-palindrome-linked-list) |
 ## Greedy
 |  |
 | ------- |
@@ -248,4 +251,8 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/adhilek19/leetcode/tree/master/0292-nim-game) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/adhilek19/leetcode/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
